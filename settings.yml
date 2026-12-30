@@ -1,0 +1,15 @@
+
+
+teenmh_loc: "Teen_Mental_Health_Dataset.csv"
+hf_loc: "heart_failure_readmission_dataset.csv"
+
+
+# External functions (local--not needed unless no internet access!):
+notin: "~/R/GitHub/my-R-functions/R/misc/notin.R"
+caviz_theme: "~/R/GitHub/my-R-functions/R/viz_ggplot/theme_caviz.R"
+report_missing: "~/R/GitHub/my-R-functions/R/misc/report_missing.R"
+prob_to_rate: "~/R/GitHub/my-R-functions/R/epi/prob_to_rate.R"
+rate_to_prob: "~/R/GitHub/my-R-functions/R/epi/rate_to_prob.R"
+decimal_to_ratio: "~/R/GitHub/my-R-functions/R/misc/decimal_to_ratio.R"
+explore_rdata: "~/R/GitHub/my-R-functions/R/misc/explore_rdata_obj.R"
+save_rdata_file: "~/R/GitHub/my-R-functions/R/misc/save_rdata.R"
